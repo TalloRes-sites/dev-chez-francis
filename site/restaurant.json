@@ -1,29 +1,37 @@
 {
-  "name": "Brasserie Lindeboom",
-  "cuisine": "Brasserie",
+  "name": "Chez Francis",
   "address": {
-    "street": "Ijzerenleen 21",
+    "street": "Borchtstraat 30/401",
     "postalCode": "2800",
     "city": "Mechelen",
     "country": "BE"
   },
-  "geo": {
-    "lat": 51.0259,
-    "lng": 4.4776
-  },
-  "phone": "015 00 00 00",
-  "email": "hallo@brasserielindeboom.be",
+  "phone": "",
+  "email": "francis@tallores.com",
   "hours": [
+    {
+      "day": 0,
+      "ranges": [
+        [
+          "11:00",
+          "18:00"
+        ],
+        [
+          "19:00",
+          "00:30"
+        ]
+      ]
+    },
     {
       "day": 1,
       "ranges": [
         [
-          "12:00",
-          "14:00"
+          "11:00",
+          "18:00"
         ],
         [
-          "18:00",
-          "22:00"
+          "19:00",
+          "00:30"
         ]
       ]
     },
@@ -31,12 +39,12 @@
       "day": 2,
       "ranges": [
         [
-          "12:00",
-          "14:00"
+          "11:00",
+          "18:00"
         ],
         [
-          "18:00",
-          "22:00"
+          "19:00",
+          "00:30"
         ]
       ]
     },
@@ -44,12 +52,12 @@
       "day": 3,
       "ranges": [
         [
-          "12:00",
-          "14:00"
+          "11:00",
+          "18:00"
         ],
         [
-          "18:00",
-          "22:00"
+          "19:00",
+          "00:30"
         ]
       ]
     },
@@ -57,12 +65,8 @@
       "day": 4,
       "ranges": [
         [
-          "12:00",
-          "14:00"
-        ],
-        [
-          "18:00",
-          "22:00"
+          "19:00",
+          "00:30"
         ]
       ]
     },
@@ -70,8 +74,8 @@
       "day": 5,
       "ranges": [
         [
-          "18:00",
-          "22:30"
+          "12:00",
+          "18:00"
         ]
       ]
     },
@@ -80,28 +84,20 @@
       "ranges": [
         [
           "12:00",
-          "15:00"
+          "18:00"
         ]
       ]
     }
   ],
-  "closures": [
-    {
-      "date": "2026-12-24"
-    },
-    {
-      "date": "2026-12-25"
-    }
-  ],
+  "closures": [],
   "company": {
-    "name": "Brasserie Lindeboom BV",
-    "enterpriseNumber": "BE 0123.456.789"
+    "name": "Test Restaurant BV",
+    "enterpriseNumber": "BE1011289831"
   },
-  "widgetFormId": "mjrbnz296awyjw",
+  "widgetFormId": "mkb2kvu7ntofkf",
   "vouchers": {
-    "enabled": true,
-    "url": "https://vouchers.tallores.com/lindeboom"
+    "enabled": false
   },
-  "maxOnlinePartySize": 10,
-  "siteUrl": "https://lindeboom.tallores.site"
+  "maxOnlinePartySize": 8,
+  "siteUrl": "https://dev-chez-francis.tallores.site"
 }
